@@ -1,4 +1,4 @@
-# types of databases to which you can connect
+# Types of databases to which you can connect
 * MySQL
 * SQLite
 
@@ -25,4 +25,13 @@ $databaseConnect = (new \DatabaseManager\DatabaseConnect())
 
 $databaseManager = new \DatabaseManager\DatabaseManager();
 $databaseManager->connect($databaseConnect);
+```
+
+# SQL Query
+```php
+$databaseManager = new DatabaseManager();
+
+# connect to database
+
+$databaseManager->query('sql');
 ```
