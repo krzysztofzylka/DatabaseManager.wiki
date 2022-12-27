@@ -1,1 +1,1 @@
-# Coming soon
+Compatible with v1.0.0
