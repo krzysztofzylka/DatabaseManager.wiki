@@ -1,1 +1,1 @@
-Welcome to the DatabaseManager wiki!
+Welcome to database manager wiki!
