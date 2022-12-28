@@ -1,1 +1,1 @@
-Compatible with v1.0.0
+Compatible with v1.0.1
