@@ -1,4 +1,4 @@
-# <p style="text-align:left; margin: 0;">Condition<span style="float:right; margin:0;">>= 1.0.0</span></p>
+# Condition  [>= 1.0.0]
 
 ## Example condition
 ```php

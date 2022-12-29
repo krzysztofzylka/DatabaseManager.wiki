@@ -1,4 +1,4 @@
-# <p style="text-align:left; margin: 0;">Create table<span style="float:right; margin:0;">>= 1.0.0</span></p>
+# Create table [>= 1.0.0]
 
 ## Example script
 See [Custom column](Column.md)
@@ -28,11 +28,11 @@ $createTable->execute(); //create table
 
 ## Predefined column methods
 
-| Method                                                           | Description                                | Type                   | Attribute | Default           | 
-|------------------------------------------------------------------|--------------------------------------------|------------------------|-----------|-------------------|
-| addIdColumn()                                                    | ID column with autoincrement (primary key) | INT / INTEGER (SQLite) | UNSIGNED  |                   |
-| addEmailColumn(bool $null = true, ?string $name = 'email')       | Email column                               | VARCHAR(255)           |           |                   |
-| addUsernameColumn(bool $null = true, ?string $name = 'username') | Username column                            | VARCHAR(255)           |           |                   |
-| addPasswordColumn(bool $null = true, ?string $name = 'password') | Password column                            | VARCHAR(255)           |           |                   |
-| addPhoneColumn(bool $null = true, ?string $name = 'phone')       | Phone column                               | INT(26)                |           |                   |
-| addDateCreatedColumn(?string $name = 'date_created')             | Created date                               | DATE_TIME              |           | CURRENT_TIMESTAMP |
+| Method                                                           | Description                                | Type                   | Attribute | Default           | Version   | 
+|------------------------------------------------------------------|--------------------------------------------|------------------------|-----------|-------------------|-----------|
+| addIdColumn()                                                    | ID column with autoincrement (primary key) | INT / INTEGER (SQLite) | UNSIGNED  |                   | \>= 1.0.0 |
+| addEmailColumn(bool $null = true, ?string $name = 'email')       | Email column                               | VARCHAR(255)           |           |                   | \>= 1.0.0 |
+| addUsernameColumn(bool $null = true, ?string $name = 'username') | Username column                            | VARCHAR(255)           |           |                   | \>= 1.0.0 |
+| addPasswordColumn(bool $null = true, ?string $name = 'password') | Password column                            | VARCHAR(255)           |           |                   | \>= 1.0.0 |
+| addPhoneColumn(bool $null = true, ?string $name = 'phone')       | Phone column                               | INT(26)                |           |                   | \>= 1.0.0 |
+| addDateCreatedColumn(?string $name = 'date_created')             | Created date                               | DATE_TIME              |           | CURRENT_TIMESTAMP | \>= 1.0.0 |

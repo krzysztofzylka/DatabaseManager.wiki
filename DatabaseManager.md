@@ -5,7 +5,7 @@
 
 # How connect to database
 
-## <p style="text-align:left; margin: 0;">MySQL<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## MySQL [>= 1.0.0]
 
 ```php
 $databaseConnect = (new \DatabaseManager\DatabaseConnect())
@@ -21,7 +21,7 @@ $databaseManager = new \DatabaseManager\DatabaseManager();
 $databaseManager->connect($databaseConnect);
 ```
 
-## <p style="text-align:left; margin: 0;">SQLite<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## SQLite [>= 1.0.0]
 
 ```php
 $databaseConnect = (new \DatabaseManager\DatabaseConnect())
@@ -32,7 +32,7 @@ $databaseManager = new \DatabaseManager\DatabaseManager();
 $databaseManager->connect($databaseConnect);
 ```
 
-## <p style="text-align:left; margin: 0;">Manual setting of the PDO connection<span style="float:right; margin:0;">>= 1.0.2</span></p>
+## Manual setting of the PDO connection [>= 1.0.2]
 
 *This method require set database type
 
@@ -47,7 +47,7 @@ $databaseManager = new \DatabaseManager\DatabaseManager();
 $databaseManager->connect($databaseConnect);
 ```
 
-# <p style="text-align:left; margin: 0;">SQL Query<span style="float:right; margin:0;">>= 1.0.0</span></p>
+# SQL Query [>= 1.0.0]
 
 ```php
 $databaseManager = new DatabaseManager();

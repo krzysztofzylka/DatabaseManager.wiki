@@ -1,11 +1,11 @@
 # Table
-## <p style="text-align:left; margin: 0;">Set table name (for select etc.)<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## Set table name (for select etc.) [>= 1.0.0]
 
 ```php
 $table = (new Table())->setName('table_name');
 ```
 
-## <p style="text-align:left; margin: 0;">Get / Set ID<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## Get / Set ID [>= 1.0.0]
 
 ```php
 $table = (new Table())->setName('table_name');
@@ -16,7 +16,7 @@ $table->setId('int'); //set id (update)
 
 # Select
 
-## <p style="text-align:left; margin: 0;">Find<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## Find [>= 1.0.0]
 See [Condition](Condition.md)
 
 ```php
@@ -38,7 +38,7 @@ $find = $table->find($conditions);
  */
 ```
 
-## <p style="text-align:left; margin: 0;">Find all<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## Find all [>= 1.0.0]
 See [Condition](Condition.md)
 
 ```php
@@ -62,7 +62,7 @@ $find = $table->findAll($conditions);
  */
 ```
 
-## <p style="text-align:left; margin: 0;">Find count<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## Find count [>= 1.0.0]
 See [Condition](Condition.md)
 
 ```php
@@ -74,7 +74,7 @@ $condition = new Condition();
 $count = $table->findCount($condition); // int, condition is not required
 ```
 
-## <p style="text-align:left; margin: 0;">Find isset<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## Find isset [>= 1.0.0]
 See [Condition](Condition.md)
 
 ```php
@@ -86,7 +86,7 @@ $condition = (new Condition())->where('login', 'admin'); //isset user in databas
 $isset = $table->findCount($condition); // bool, condition is not required
 ```
 
-## <p style="text-align:left; margin: 0;">Insert<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## Insert [>= 1.0.0]
 See [Condition](Condition.md)
 
 ```php
@@ -102,7 +102,7 @@ $insertId = $table->getId(); //insert ID
 
 # Update
 
-## <p style="text-align:left; margin: 0;">Standard<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## Standard [>= 1.0.0]
 
 ```php
 $table = (new Table())->setName('table_name')->setId(1);
@@ -113,7 +113,7 @@ $table->update([
 ]); //return true or false
 ```
 
-## <p style="text-align:left; margin: 0;">Single column<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## Single column [>= 1.0.0]
 
 ```php
 $table = (new Table())->setName('table_name')->setId(1);
@@ -130,7 +130,7 @@ $table->setId(2)->delete(); // delete item id=2
 $table->delete(6); //delete item id=6
 ```
 
-# <p style="text-align:left; margin: 0;">Get columns list<span style="float:right; margin:0;">>= 1.0.0</span></p>
+# Get columns list [>= 1.0.0]
 
 ```php
 $columnName = null; //get single column data, default null

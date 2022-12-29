@@ -14,7 +14,7 @@ try {
 }
 ```
 
-## <p style="text-align:left; margin: 0;">Begin transaction<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## Begin transaction [>= 1.0.0]
 
 ```php
 $transaction = new \DatabaseManager\Transaction();
@@ -22,7 +22,7 @@ $transaction = new \DatabaseManager\Transaction();
 $transaction->begin();
 ```
 
-## <p style="text-align:left; margin: 0;">Commit transaction<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## Commit transaction [>= 1.0.0]
 
 ```php
 $transaction = new \DatabaseManager\Transaction();
@@ -30,7 +30,7 @@ $transaction = new \DatabaseManager\Transaction();
 $transaction->commit();
 ```
 
-## <p style="text-align:left; margin: 0;">Rollback transaction<span style="float:right; margin:0;">>= 1.0.0</span></p>
+## Rollback transaction [>= 1.0.0]
 
 ```php
 $transaction = new \DatabaseManager\Transaction();

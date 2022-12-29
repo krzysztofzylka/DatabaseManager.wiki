@@ -1,7 +1,5 @@
 # Alter table
-
-## <p style="text-align:left; margin: 0;">Add column to table<span style="float:right; margin:0;">>= 1.0.0</span></p>
-
+## Add column to table [>= 1.0.0]
 ```php
 # connect to database
 
@@ -16,9 +14,7 @@ $updateTable = (new \DatabaseManager\AlterTable())
 
 $updateTable->execute(); //create table
 ```
-
-## <p style="text-align:left; margin: 0;">Extend enum values<span style="float:right; margin:0;">>= 1.0.0</span></p>
-
+## Extend enum values [>= 1.0.0]
 ```php
 $updateTable = (new \DatabaseManager\AlterTable())
     ->extendEnum(

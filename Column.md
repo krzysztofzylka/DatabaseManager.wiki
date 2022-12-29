@@ -1,4 +1,4 @@
-# <p style="text-align:left; margin: 0;">Column<span style="float:right; margin:0;">>= 1.0.0</span></p>
+# Column [>= 1.0.0]
 ## Object
 ```php
 $column = new DatabaseManager\Column();
@@ -17,3 +17,5 @@ $column = new DatabaseManager\Column();
 
 ## Column types
 List is available in **ColumnType** enum
+
+[Alter-table.md](Alter-table.md)
