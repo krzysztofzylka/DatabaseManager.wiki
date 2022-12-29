@@ -17,7 +17,7 @@ $table->setId('int'); //set id (update)
 # Select
 
 ## Find [>= 1.0.0]
-See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Column)
+See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Condition)
 
 ```php
 use DatabaseManager\Condition;
@@ -39,7 +39,7 @@ $find = $table->find($conditions);
 ```
 
 ## Find all [>= 1.0.0]
-See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Column)
+See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Condition)
 
 ```php
 use DatabaseManager\Condition;
@@ -63,7 +63,7 @@ $find = $table->findAll($conditions);
 ```
 
 ## Find count [>= 1.0.0]
-See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Column)
+See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Condition)
 
 ```php
 use DatabaseManager\Condition;
@@ -75,7 +75,7 @@ $count = $table->findCount($condition); // int, condition is not required
 ```
 
 ## Find isset [>= 1.0.0]
-See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Column)
+See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Condition)
 
 ```php
 use DatabaseManager\Condition;
@@ -87,7 +87,7 @@ $isset = $table->findCount($condition); // bool, condition is not required
 ```
 
 ## Insert [>= 1.0.0]
-See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Column)
+See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Condition)
 
 ```php
 $table = (new Table())->setName('table_name');
