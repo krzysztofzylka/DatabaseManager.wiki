@@ -1,6 +1,7 @@
-# Create table
+# <p style="text-align:left; margin: 0;">Create table<span style="float:right; margin:0;">>= 1.0.0</span></p>
 
 ## Example script
+
 ```php
 # connect to database
 
@@ -25,6 +26,7 @@ $createTable->execute(); //create table
 ```
 
 ## Predefined column methods
+
 | Method                                                           | Description                                | Type                   | Attribute | Default           | 
 |------------------------------------------------------------------|--------------------------------------------|------------------------|-----------|-------------------|
 | addIdColumn()                                                    | ID column with autoincrement (primary key) | INT / INTEGER (SQLite) | UNSIGNED  |                   |
