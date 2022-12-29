@@ -14,6 +14,7 @@ $column = new DatabaseManager\Column();
 | setDefault(mixed $default)                    | Default value               |         | \>= 1.0.0 |
 | setType(ColumnType $type, mixed $size = null) | Set column type             |         | \>= 1.0.0 |
 | setUnsigned(bool $unsigned)                   | Is unsigned                 | false   | \>= 1.0.0 |
+| addTrigger(Trigger $trigger)                  | Add trigger                 |         | \>= 1.0.2 |
 
 ## Column types
 List is available in **ColumnType** enum
