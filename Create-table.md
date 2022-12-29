@@ -1,7 +1,7 @@
 # Create table [>= 1.0.0]
 
 ## Example script
-See [Custom column](Column.md)
+See [Custom column](https://github.com/krzysztofzylka/DatabaseManager/wiki/Column)
 
 ```php
 # connect to database

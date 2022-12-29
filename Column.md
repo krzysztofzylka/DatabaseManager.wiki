@@ -18,4 +18,4 @@ $column = new DatabaseManager\Column();
 ## Column types
 List is available in **ColumnType** enum
 
-[Alter-table.md](Alter-table.md)
+[Alter-table.md](https://github.com/krzysztofzylka/DatabaseManager/wiki/Alter-table)

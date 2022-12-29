@@ -1,4 +1,4 @@
-# Condition  [>= 1.0.0]
+# Condition [>= 1.0.0]
 
 ## Example condition
 ```php
@@ -19,6 +19,6 @@ $conditionNotAllowUser = (new Condition())
 ```
 
 ## Available method
-* <p style="text-align:left; margin: 0;">Where<span style="float:right; margin:0;">>= 1.0.0</span></p>
-* <p style="text-align:left; margin: 0;">orWhere<span style="float:right; margin:0;">>= 1.0.0</span></p>
-* <p style="text-align:left; margin: 0;">andWhere<span style="float:right; margin:0;">>= 1.0.0</span></p>
+* Where [>= 1.0.0]
+* orWhere [>= 1.0.0]
+* andWhere [>= 1.0.0]
