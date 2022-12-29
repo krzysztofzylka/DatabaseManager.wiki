@@ -17,7 +17,7 @@ $table->setId('int'); //set id (update)
 # Select
 
 ## Find [>= 1.0.0]
-See [Condition](Condition.md)
+See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Column)
 
 ```php
 use DatabaseManager\Condition;
@@ -39,7 +39,7 @@ $find = $table->find($conditions);
 ```
 
 ## Find all [>= 1.0.0]
-See [Condition](Condition.md)
+See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Column)
 
 ```php
 use DatabaseManager\Condition;
@@ -63,7 +63,7 @@ $find = $table->findAll($conditions);
 ```
 
 ## Find count [>= 1.0.0]
-See [Condition](Condition.md)
+See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Column)
 
 ```php
 use DatabaseManager\Condition;
@@ -75,7 +75,7 @@ $count = $table->findCount($condition); // int, condition is not required
 ```
 
 ## Find isset [>= 1.0.0]
-See [Condition](Condition.md)
+See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Column)
 
 ```php
 use DatabaseManager\Condition;
@@ -87,7 +87,7 @@ $isset = $table->findCount($condition); // bool, condition is not required
 ```
 
 ## Insert [>= 1.0.0]
-See [Condition](Condition.md)
+See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Column)
 
 ```php
 $table = (new Table())->setName('table_name');
@@ -121,7 +121,7 @@ $table = (new Table())->setName('table_name')->setId(1);
 $table->updateValue('column1', 'new value'); //return bool
 ```
 
-# <p style="text-align:left; margin: 0;">Delete<span style="float:right; margin:0;">>= 1.0.0</span></p>
+# Delete [>= 1.0.0]
 
 ```php
 $table = (new Table())->setName('table_name');
