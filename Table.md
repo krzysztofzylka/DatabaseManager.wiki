@@ -17,6 +17,7 @@ $table->setId('int'); //set id (update)
 # Select
 
 ## <p style="text-align:left; margin: 0;">Find<span style="float:right; margin:0;">>= 1.0.0</span></p>
+See [Condition](Condition.md)
 
 ```php
 use DatabaseManager\Condition;
@@ -38,6 +39,7 @@ $find = $table->find($conditions);
 ```
 
 ## <p style="text-align:left; margin: 0;">Find all<span style="float:right; margin:0;">>= 1.0.0</span></p>
+See [Condition](Condition.md)
 
 ```php
 use DatabaseManager\Condition;
@@ -61,6 +63,7 @@ $find = $table->findAll($conditions);
 ```
 
 ## <p style="text-align:left; margin: 0;">Find count<span style="float:right; margin:0;">>= 1.0.0</span></p>
+See [Condition](Condition.md)
 
 ```php
 use DatabaseManager\Condition;
@@ -72,6 +75,7 @@ $count = $table->findCount($condition); // int, condition is not required
 ```
 
 ## <p style="text-align:left; margin: 0;">Find isset<span style="float:right; margin:0;">>= 1.0.0</span></p>
+See [Condition](Condition.md)
 
 ```php
 use DatabaseManager\Condition;
@@ -83,6 +87,7 @@ $isset = $table->findCount($condition); // bool, condition is not required
 ```
 
 ## <p style="text-align:left; margin: 0;">Insert<span style="float:right; margin:0;">>= 1.0.0</span></p>
+See [Condition](Condition.md)
 
 ```php
 $table = (new Table())->setName('table_name');

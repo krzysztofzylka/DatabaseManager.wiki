@@ -1,6 +1,7 @@
 # <p style="text-align:left; margin: 0;">Create table<span style="float:right; margin:0;">>= 1.0.0</span></p>
 
 ## Example script
+See [Custom column](Column.md)
 
 ```php
 # connect to database
