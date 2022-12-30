@@ -6,7 +6,7 @@
 $updateTable = (new \krzysztofzylka\DatabaseManager\AlterTable())
     ->setName('user') //set table name
     ->addColumn(
-        (new DatabaseManager\Column())
+        (new krzysztofzylka\DatabaseManager\Column())
             ->setName('permission') //column name
             ->setType(\krzysztofzylka\DatabaseManager\Enum\ColumnType::varchar, 255)
     ); //add custom column

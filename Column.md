@@ -1,7 +1,7 @@
 # Column [>= 1.0.0]
 ## Object
 ```php
-$column = new DatabaseManager\Column();
+$column = new krzysztofzylka\DatabaseManager\Column();
 ```
 
 ## Available methods

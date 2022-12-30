@@ -7,7 +7,7 @@ See [Custom column](https://github.com/krzysztofzylka/DatabaseManager/wiki/Colum
 # connect to database
 
 //create custom table
-$customColumn = (new DatabaseManager\Column())
+$customColumn = (new krzysztofzylka\DatabaseManager\Column())
     ->setName('name') //column name
     ->setNull(false) //null (true), not null (false) (default false)
     ->setAutoincrement(false) //is autoincrement

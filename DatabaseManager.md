@@ -50,7 +50,7 @@ $databaseManager->connect($databaseConnect);
 # SQL Query [>= 1.0.0]
 
 ```php
-$databaseManager = new DatabaseManager();
+$databaseManager = new krzysztofzylka\DatabaseManager();
 
 # connect to database
 
