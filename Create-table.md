@@ -11,14 +11,14 @@ $customColumn = (new DatabaseManager\Column())
     ->setName('name') //column name
     ->setNull(false) //null (true), not null (false) (default false)
     ->setAutoincrement(false) //is autoincrement
-    ->setType(\DatabaseManager\Enum\ColumnType::varchar, 255) //table type with length
+    ->setType(\krzysztofzylka\DatabaseManager\Enum\ColumnType::varchar, 255) //table type with length
     ->setDefault() //default value (default empty)
     ->setUnsigned(false) //unsigned attribute
     ->setPrimary(false) //is primary (default false)
     ->setExtra(); //extra value
 
 
-$createTable = (new \DatabaseManager\CreateTable())
+$createTable = (new \krzysztofzylka\DatabaseManager\CreateTable())
     ->setName('user') //defined new table name
     ->addIdColumn() //predefined id column
     ->addColumn($customColumn); //add custom column

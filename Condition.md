@@ -2,7 +2,7 @@
 
 ## Example condition
 ```php
-use DatabaseManager\Condition;
+use \krzysztofzylka\DatabaseManager\Condition;
 
 $condition = (new Condition())
     ->where('user.id', '1');

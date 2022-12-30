@@ -1,7 +1,7 @@
 # Transaction
 ## Example
 ```php
-$transaction = new \DatabaseManager\Transaction();
+$transaction = new \krzysztofzylka\DatabaseManager\Transaction();
 
 $transaction->begin();
 
@@ -17,7 +17,7 @@ try {
 ## Begin transaction [>= 1.0.0]
 
 ```php
-$transaction = new \DatabaseManager\Transaction();
+$transaction = new \krzysztofzylka\DatabaseManager\Transaction();
 
 $transaction->begin();
 ```
@@ -25,7 +25,7 @@ $transaction->begin();
 ## Commit transaction [>= 1.0.0]
 
 ```php
-$transaction = new \DatabaseManager\Transaction();
+$transaction = new \krzysztofzylka\DatabaseManager\Transaction();
 
 $transaction->commit();
 ```
@@ -33,7 +33,7 @@ $transaction->commit();
 ## Rollback transaction [>= 1.0.0]
 
 ```php
-$transaction = new \DatabaseManager\Transaction();
+$transaction = new \krzysztofzylka\DatabaseManager\Transaction();
 
 $transaction->rollback();
 ```

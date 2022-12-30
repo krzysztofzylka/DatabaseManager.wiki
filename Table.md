@@ -20,7 +20,7 @@ $table->setId('int'); //set id (update)
 See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Condition)
 
 ```php
-use DatabaseManager\Condition;
+use \krzysztofzylka\DatabaseManager\Condition;
 
 $table = (new Table())->setName('table_name');
 
@@ -42,7 +42,7 @@ $find = $table->find($conditions);
 See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Condition)
 
 ```php
-use DatabaseManager\Condition;
+use \krzysztofzylka\DatabaseManager\Condition;
 
 $table = (new Table())->setName('table_name');
 
@@ -66,7 +66,7 @@ $find = $table->findAll($conditions);
 See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Condition)
 
 ```php
-use DatabaseManager\Condition;
+use \krzysztofzylka\DatabaseManager\Condition;
 
 $table = (new Table())->setName('table_name');
 
@@ -78,7 +78,7 @@ $count = $table->findCount($condition); // int, condition is not required
 See [Condition](https://github.com/krzysztofzylka/DatabaseManager/wiki/Condition)
 
 ```php
-use DatabaseManager\Condition;
+use \krzysztofzylka\DatabaseManager\Condition;
 
 $table = (new Table())->setName('table_name');
 

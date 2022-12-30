@@ -8,8 +8,8 @@
 ## MySQL [>= 1.0.0]
 
 ```php
-$databaseConnect = (new \DatabaseManager\DatabaseConnect())
-        ->setType(\DatabaseManager\Enum\DatabaseType::mysql) //type as mysql
+$databaseConnect = (new \krzysztofzylka\DatabaseManager\DatabaseConnect())
+        ->setType(\krzysztofzylka\DatabaseManager\Enum\DatabaseType::mysql) //type as mysql
         ->setDatabaseName('name') //database name
         ->setCharset('utf8') //set database charset (default utf8)
         ->setHost('127.0.0.1') //database host (default 127.0.0.1)
@@ -17,18 +17,18 @@ $databaseConnect = (new \DatabaseManager\DatabaseConnect())
         ->setPassword('password') //database password (default '')
         ->setDebug(false); //set debug mode
 
-$databaseManager = new \DatabaseManager\DatabaseManager();
+$databaseManager = new \krzysztofzylka\DatabaseManager\krzysztofzylka\DatabaseManager();
 $databaseManager->connect($databaseConnect);
 ```
 
 ## SQLite [>= 1.0.0]
 
 ```php
-$databaseConnect = (new \DatabaseManager\DatabaseConnect())
-        ->setType(\DatabaseManager\Enum\DatabaseType::sqlite) //type as sqlite
+$databaseConnect = (new \krzysztofzylka\DatabaseManager\DatabaseConnect())
+        ->setType(\krzysztofzylka\DatabaseManager\Enum\DatabaseType::sqlite) //type as sqlite
         ->setSqlitePath('database.sqlite'); //sqlite path (default database.sqlite)
 
-$databaseManager = new \DatabaseManager\DatabaseManager();
+$databaseManager = new \krzysztofzylka\DatabaseManager\krzysztofzylka\DatabaseManager();
 $databaseManager->connect($databaseConnect);
 ```
 
@@ -39,11 +39,11 @@ $databaseManager->connect($databaseConnect);
 ```php
 $connection = new PDO(...);
 
-$databaseConnect = (new \DatabaseManager\DatabaseConnect())
-        ->setType(\DatabaseManager\Enum\DatabaseType::mysql) //type
+$databaseConnect = (new \krzysztofzylka\DatabaseManager\DatabaseConnect())
+        ->setType(\krzysztofzylka\DatabaseManager\Enum\DatabaseType::mysql) //type
         ->setConnection($connection);
 
-$databaseManager = new \DatabaseManager\DatabaseManager();
+$databaseManager = new \krzysztofzylka\DatabaseManager\krzysztofzylka\DatabaseManager();
 $databaseManager->connect($databaseConnect);
 ```
 
