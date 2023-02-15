@@ -37,3 +37,5 @@ $createTable->execute(); //create table
 | addPhoneColumn(bool $null = true, ?string $name = 'phone')       | Phone column                               | INT(26)                |                     |                   | \>= 1.0.0 |
 | addDateCreatedColumn(?string $name = 'date_created')             | Created date                               | DATE_TIME              |                     | CURRENT_TIMESTAMP | \>= 1.0.0 |
 | addDateModifyColumn(?string $name = 'date_modify')               | Modify date                                | DATE_TIME              | Auto update trigger | CURRENT_TIMESTAMP | \>= 1.0.2 |
+addSimpleVarcharColumn(?string $name, int $size = 255, bool $null = true)               | Simple varchar column                                | VARCHAR              |                    |                    | \>= 1.0.8 |
+addSimpleIntColumn(?string $name, bool $null = true)               | Simple int column                                | INT              |                    |                    | \>= 1.0.8 |
